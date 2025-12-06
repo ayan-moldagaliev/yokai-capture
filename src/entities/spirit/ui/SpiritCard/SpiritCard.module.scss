@@ -1,0 +1,121 @@
+.card {
+  background: var(--color-surface);
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 1px solid var(--color-border);
+  transition: all 0.3s ease;
+  
+  &:hover {
+    background: var(--color-surface-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  }
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.name {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.threatBadge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  
+  &.threatLow {
+    background: rgba(34, 197, 94, 0.2);
+    color: var(--threat-low);
+    border: 1px solid var(--threat-low);
+  }
+  
+  &.threatMedium {
+    background: rgba(245, 158, 11, 0.2);
+    color: var(--threat-medium);
+    border: 1px solid var(--threat-medium);
+  }
+  
+  &.threatHigh {
+    background: rgba(239, 68, 68, 0.2);
+    color: var(--threat-high);
+    border: 1px solid var(--threat-high);
+  }
+  
+  &.threatCritical {
+    background: rgba(220, 38, 38, 0.2);
+    color: var(--threat-critical);
+    border: 1px solid var(--threat-critical);
+    animation: pulse 1.5s infinite;
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+.threatLow {
+  border-left: 4px solid var(--threat-low);
+}
+
+.threatMedium {
+  border-left: 4px solid var(--threat-medium);
+}
+
+.threatHigh {
+  border-left: 4px solid var(--threat-high);
+}
+
+.threatCritical {
+  border-left: 4px solid var(--threat-critical);
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.infoRow {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.label {
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+}
+
+.value {
+  font-size: 0.9rem;
+}
+
+.status {
+  font-weight: 600;
+  font-size: 0.9rem;
+  
+  &.active {
+    color: var(--color-warning);
+  }
+  
+  &.captured {
+    color: var(--color-success);
+  }
+}
+
+.actions {
+  margin-top: auto;
+}
